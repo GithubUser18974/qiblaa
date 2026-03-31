@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/prayer_name_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Next Prayer"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textAllCaps="true"
+        android:letterSpacing="0.05" />
+
+    <TextView
+        android:id="@+id/prayer_time_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="--:-- AM"
+        android:textColor="#2DD4BF"
+        android:textSize="26sp"
+        android:layout_marginTop="4dp"
+        android:textStyle="bold" />
+        
+    <Chronometer
+        android:id="@+id/prayer_countdown"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#9CA3AF"
+        android:textSize="12sp"
+        android:layout_marginTop="8dp"
+        android:countDown="true"
+        android:format="In %s"/>
+</LinearLayout>

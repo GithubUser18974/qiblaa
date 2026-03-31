@@ -1,0 +1,81 @@
+[
+  {
+    "id": 1,
+    "category": "When Waking Up",
+    "duas": [
+      {
+        "id": 101,
+        "arabic": "الْحَمْدُ للهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+        "transliteration": "Alhamdu lillahil-ladhi ahyana ba'da ma amatana wa-ilahin-nushur.",
+        "translation": "All praise is to Allah Who gave us life after having taken it from us and unto Him is the resurrection.",
+        "reference": "Al-Bukhari 11/113, Muslim 4/2083"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "category": "Morning & Evening",
+    "duas": [
+      {
+        "id": 201,
+        "arabic": "بِسْمِ اللهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+        "transliteration": "Bismillahil-ladhi la yadurru ma'as-mihi shai'un fil-ardi wa la fis-sama'i, wa Huwas-Sami'ul-'Alim.",
+        "translation": "In the Name of Allah with Whose Name there is protection against every kind of harm in the earth or in the heaven, and He is the All-Hearing and All-Knowing.",
+        "reference": "Abu Dawud 4/323, At-Tirmidhi 5/465"
+      },
+      {
+        "id": 202,
+        "arabic": "رَضِيتُ بِاللَّهِ رَبَّاً، وَبِالْإِسْلَامِ دِيناً، وَبِمُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَبِيّاً",
+        "transliteration": "Radhitu billahi Rabban, wa bil-Islami dinan, wa bi-Muhammadin (sallallahu 'alayhi wa sallam) Nabiyyan.",
+        "translation": "I am pleased with Allah as my Lord, with Islam as my religion and with Muhammad (peace and blessings of Allah be upon him) as my Prophet.",
+        "reference": "Abu Dawud 4/318, At-Tirmidhi 5/465"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "category": "Before Eating",
+    "duas": [
+      {
+        "id": 301,
+        "arabic": "بِسْمِ اللهِ",
+        "transliteration": "Bismillah.",
+        "translation": "In the Name of Allah.",
+        "reference": "Abu Dawud 3/347, At-Tirmidhi 4/288"
+      },
+      {
+        "id": 302,
+        "arabic": "اللَّهُمَّ بَارِكْ لَنَا فِيهِ وَأَطْعِمْنَا خَيْراً مِنْهُ",
+        "transliteration": "Allahumma barik lana fihi wa at'imna khayran minhu.",
+        "translation": "O Allah, bless it for us and feed us with better than it.",
+        "reference": "At-Tirmidhi 5/506"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "category": "Leaving the Home",
+    "duas": [
+      {
+        "id": 401,
+        "arabic": "بِسْمِ اللهِ، تَوَكَّلْتُ عَلَى اللهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+        "transliteration": "Bismillahi, tawakkaltu 'alal-lahi, wa la hawla wa la quwwata illa billah.",
+        "translation": "In the Name of Allah, I have placed my trust in Allah, there is no might and no power except by Allah.",
+        "reference": "Abu Dawud 4/325, At-Tirmidhi 5/490"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "category": "When Sleeping",
+    "duas": [
+      {
+        "id": 501,
+        "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+        "transliteration": "Bismikal-lahumma amutu wa-ahya.",
+        "translation": "In Your Name, O Allah, I die and I live.",
+        "reference": "Al-Bukhari 11/113, Muslim 4/2083"
+      }
+    ]
+  }
+]
